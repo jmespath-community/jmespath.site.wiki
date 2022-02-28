@@ -1,4 +1,4 @@
 Welcome to the JMESPath wiki!
 
 
-* [Frequently Used Paths](fup): common JMESPath challenges, tips and tricks.
+* [Frequently Used Paths](frequently-used-paths): common JMESPath challenges, tips and tricks.

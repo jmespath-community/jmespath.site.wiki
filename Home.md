@@ -24,14 +24,12 @@ Click `Reopen in Container`.
 
 ![](./assets/vscode_devcontainer_workspace.png)
 
-- Open the Visual Studio Code integrated terminal and type `make html` to build the static website.
-
-![](./assets/vscode_make_html.png)
-
-- Type `. ./serve.sh &` to start a local web server in the background inside the dev container image.
-
-![](./assets/vscode_serve_localhost.png)
-
-- This will start a local web server and prompt to navigate to `http://localhost:8000`. Navigage and test your changes.
+On the first start, the website is automatically generated and served on [a local development server](http://localhost:1313) that you can use this container to test your developments.
 
 ![](./assets/vscode_open_browser.png)
+
+- Locate the Visual Studio Code console and press <kbd>Ctrl</kbd>+<kbd>C</kbd> to exit the local development server.
+
+- Open the Visual Studio Code integrated terminal and type `hugo` to build the static website after a change. You can also type `hugo server` to run the local development server.
+
+![](./assets/vscode_serve_localhost.png)
